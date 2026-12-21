@@ -1,0 +1,35 @@
+{
+  "schema": "m06.fixture.v1",
+  "mode": "OFFLINE_SYNTHETIC",
+  "observations": [
+    {
+      "observation_id": "m06-equity",
+      "instrument_id": "INSTRUMENT-M05-CLI-EQUITY",
+      "listing_id": "LISTING-M05-CLI-EQUITY",
+      "provider_id": "synthetic.m06",
+      "observation_type": "CLOSE",
+      "market_event_at": "2026-01-02T16:00:00Z",
+      "available_at": "2026-01-02T16:00:00Z",
+      "value": "550",
+      "currency": "EUR",
+      "adjustment": "RAW_UNADJUSTED"
+    },
+    {
+      "observation_id": "m06-etf",
+      "instrument_id": "INSTRUMENT-M05-CLI-ETF",
+      "listing_id": "LISTING-M05-CLI-ETF",
+      "provider_id": "synthetic.m06",
+      "observation_type": "CLOSE",
+      "market_event_at": "2026-01-02T16:00:00Z",
+      "available_at": "2026-01-02T16:00:00Z",
+      "value": "283",
+      "currency": "EUR",
+      "adjustment": "RAW_UNADJUSTED"
+    }
+  ],
+  "expected_m05": {
+    "nav": {"amount": "10505", "currency": "EUR"},
+    "economic_result": {"amount": "505", "currency": "EUR"},
+    "simple_return": "0.0505"
+  }
+}

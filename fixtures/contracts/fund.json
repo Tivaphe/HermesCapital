@@ -1,0 +1,9 @@
+{
+  "fund_id": "FUND-00000001-0000-4000-8000-000000000001",
+  "experiment_id": "EXPERIMENT-00000001-0000-4000-8000-000000000001",
+  "name": "Hermes Capital synthetic test fund",
+  "base_currency": "EUR",
+  "initial_capital": {"amount": "10000.00", "currency": "EUR"},
+  "mode": "PAPER",
+  "status": "DRAFT"
+}

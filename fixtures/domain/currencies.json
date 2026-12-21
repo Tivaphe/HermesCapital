@@ -1,0 +1,10 @@
+{
+  "type": "synthetic_domain_fixture",
+  "currencies": [
+    {"code": "EUR", "name": "Euro", "settlement_decimals": 2},
+    {"code": "USD", "name": "United States dollar", "settlement_decimals": 2},
+    {"code": "GBP", "name": "Pound sterling", "settlement_decimals": 2},
+    {"code": "JPY", "name": "Japanese yen", "settlement_decimals": 0},
+    {"code": "KWD", "name": "Kuwaiti dinar", "settlement_decimals": 3}
+  ]
+}

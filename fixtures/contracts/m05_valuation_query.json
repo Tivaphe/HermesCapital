@@ -1,0 +1,21 @@
+{
+  "contract_version": "m05.valuation-query.v1",
+  "request_id": "REQ-M05-FIXTURE-001",
+  "experiment_id": "EXPERIMENT-M05-SYNTHETIC",
+  "fund_id": "FUND-M05-SYNTHETIC",
+  "valuation_as_of": "2026-01-02T16:00:00Z",
+  "knowledge_cutoff": "2026-01-02T16:00:00Z",
+  "generated_at": "2026-01-02T16:00:00Z",
+  "accounting_revision_kind": "EXPLICIT",
+  "accounting_revision": 7,
+  "base_currency": "EUR",
+  "price_policy_id": "valuation-default",
+  "price_policy_version": 1,
+  "fx_policy_id": "valuation-default",
+  "fx_policy_version": 1,
+  "quality_scope": "STRICT",
+  "include_liquidation": false,
+  "reporting_timezone": "UTC",
+  "correlation_id": "fixture-m05",
+  "knowledge_mode": "AS_KNOWN"
+}

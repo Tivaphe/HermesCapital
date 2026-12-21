@@ -1,0 +1,163 @@
+schema_version: 1
+
+fund:
+  name: "Hermes Capital"
+  mode: "paper"
+  initial_capital: "10000.00"
+  base_currency: "EUR"
+  timezone: "Europe/Paris"
+  language: "fr"
+
+  allow_external_deposits: false
+  allow_capital_reset: false
+  allow_negative_balance: false
+
+experiment:
+  official_start: null
+  status: "draft"
+  allow_strategy_evolution: true
+  allow_voluntary_learning: true
+  preserve_decision_history: true
+  preserve_strategy_history: true
+
+investment:
+  philosophy: "opportunistic_long_term"
+  tactical_trading: true
+  hedging: true
+
+  assets:
+    stocks: true
+    etfs: true
+    crypto: true
+    bond_etfs: true
+    commodity_etps: true
+    listed_real_estate: true
+
+    options: false
+    futures: false
+    direct_short_selling: false
+    margin_trading: false
+
+  fractional_shares: true
+
+risk:
+  profile: "autonomous"
+
+  hard_limits:
+    max_gross_exposure_pct: 100
+    max_position_pct: 100
+    max_crypto_pct: 100
+    direct_leverage: false
+
+  drawdown_reviews_pct:
+    - 10
+    - 20
+    - 35
+    - 50
+    - 75
+    - 90
+
+  automatic_reset: false
+  automatic_bailout: false
+
+fees:
+  stocks_rate: "0.0010"
+  etfs_rate: "0.0010"
+  crypto_rate: "0.0020"
+  forex_rate: "0.0015"
+
+slippage:
+  stocks_rate: "0.0005"
+  etfs_rate: "0.0005"
+  crypto_rate: "0.0010"
+
+
+taxation:
+  enabled: true
+  jurisdiction: "FR"
+  investor_type: "private"
+  securities_account: "CTO"
+  crypto_account: true
+  tax_regime: "PFU"
+  require_validated_rules: true
+
+sustainability:
+  mode: "neutral"
+
+  preferences:
+    environment: 0
+    social: 0
+    governance: 0
+
+  sector_preferences:
+    fossil_fuels: 0
+    renewables: 0
+    nuclear: 0
+    defense: 0
+
+  strict_exclusions: []
+
+autonomy:
+  asset_selection: true
+  allocation: true
+  research: true
+  learning: true
+  strategy_revision: true
+  working_memory_management: true
+
+  modify_source_code: false
+  modify_accounting: false
+  modify_tax_rules: false
+  modify_risk_limits: false
+  modify_own_permissions: false
+  access_private_benchmarks: false
+
+scheduling:
+  timezone: "Europe/Paris"
+
+  weekday_target_sessions: 4
+  weekend_target_sessions: 2
+  maximum_daily_sessions: 8
+
+  allow_optional_sessions: true
+  allow_event_requests: true
+
+  wake_computer: false
+  skip_stale_sessions: true
+  minimize_catch_up: true
+
+compute:
+  priority: "background"
+  local_inference_only: true
+  paid_fallback: false
+
+  max_concurrent_sessions: 1
+  max_concurrent_subagents: 1
+  max_delegation_depth: 1
+
+  daily_generated_tokens_target: 60000
+  daily_inference_seconds_target: 1200
+
+  normal_context_target: 24000
+  deep_context_target: 64000
+
+  defer_if_busy: true
+  retry_delay_minutes: 15
+
+  quiet_hours:
+    start: "23:30"
+    end: "06:30"
+
+inference:
+  provider: "strata"
+  base_url: "http://127.0.0.1:8080/v1"
+  model: "qwen4-35b-a3b-gsq-rco-iq3_xxs"
+
+  configured_context_length: 131072
+
+monitoring:
+  enabled: true
+  collect_hardware_metrics: true
+  collect_financial_session_metrics: true
+  collect_private_conversations: false
+  store_raw_reasoning: false

@@ -1,0 +1,48 @@
+{
+  "fixture_id": "M03-SYNTHETIC-LEDGER-001",
+  "status": "SYNTHETIC_ONLY",
+  "accounting_currency": "EUR",
+  "fund": {
+    "fund_id": "FUND-00000001-0000-4000-8000-000000000001",
+    "account_id": "ACCOUNT-00000001-0000-4000-8000-000000000001",
+    "initial_capital": "10000.00"
+  },
+  "movements": [
+    {
+      "kind": "INITIAL_CAPITAL",
+      "amount": "10000.00",
+      "currency": "EUR",
+      "idempotency_key": "fixture-initial-capital"
+    },
+    {
+      "kind": "ACQUISITION",
+      "instrument_id": "INSTRUMENT-00000001-0000-4000-8000-000000000001",
+      "listing_id": "LISTING-00000001-0000-4000-8000-000000000001",
+      "quantity": "5",
+      "unit_price": "250.00",
+      "gross_consideration": "1250.00",
+      "commission": "1.25",
+      "currency": "EUR",
+      "idempotency_key": "fixture-acquisition"
+    },
+    {
+      "kind": "DISPOSAL",
+      "instrument_id": "INSTRUMENT-00000001-0000-4000-8000-000000000001",
+      "listing_id": "LISTING-00000001-0000-4000-8000-000000000001",
+      "quantity": "2",
+      "unit_price": "300.00",
+      "gross_consideration": "600.00",
+      "commission": "0.60",
+      "currency": "EUR",
+      "idempotency_key": "fixture-disposal"
+    }
+  ],
+  "expected_projection": {
+    "cash_eur": "9348.15",
+    "quantity": "3",
+    "remaining_cost_eur": "750.00",
+    "realized_gain_eur": "100.00",
+    "realized_loss_eur": "0.00",
+    "reconciliation": "PASS"
+  }
+}

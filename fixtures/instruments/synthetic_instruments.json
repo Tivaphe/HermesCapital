@@ -1,0 +1,72 @@
+{
+  "type": "synthetic_domain_fixture",
+  "warning": "No real instrument identifier or market data is used.",
+  "instruments": [
+    {
+      "instrument_id": "INSTRUMENT-00000001-0000-4000-8000-000000000001",
+      "name": "Synthetic US technology equity",
+      "symbol": "TEST-US",
+      "instrument_type": "EQUITY",
+      "quote_currency": "USD",
+      "sector": "technology",
+      "fractional_allowed": true
+    },
+    {
+      "instrument_id": "INSTRUMENT-00000002-0000-4000-8000-000000000002",
+      "name": "Synthetic European equity",
+      "symbol": "TEST-EU",
+      "instrument_type": "EQUITY",
+      "quote_currency": "EUR",
+      "sector": "industrials",
+      "fractional_allowed": false
+    },
+    {
+      "instrument_id": "INSTRUMENT-00000003-0000-4000-8000-000000000003",
+      "name": "Synthetic international ETF",
+      "symbol": "TEST-ETF",
+      "instrument_type": "ETF",
+      "listings": ["EUR", "USD"],
+      "distribution_policy": "ACCUMULATING"
+    },
+    {
+      "instrument_id": "INSTRUMENT-00000004-0000-4000-8000-000000000004",
+      "name": "Synthetic pence product",
+      "symbol": "TEST-GBX",
+      "instrument_type": "ETC",
+      "quote_unit": "GBp",
+      "quote_currency": "GBP",
+      "quote_multiplier": "0.01"
+    },
+    {
+      "instrument_id": "INSTRUMENT-00000005-0000-4000-8000-000000000005",
+      "name": "Synthetic token",
+      "symbol": "TCOIN",
+      "instrument_type": "CRYPTO_ASSET",
+      "network": "SyntheticNet",
+      "technical_decimals": 18
+    },
+    {
+      "instrument_id": "INSTRUMENT-00000006-0000-4000-8000-000000000006",
+      "name": "Synthetic inverse daily ETF",
+      "symbol": "TEST-INV",
+      "instrument_type": "ETF",
+      "inverse": true,
+      "reset_frequency": "DAILY",
+      "eligibility": "UNKNOWN"
+    },
+    {
+      "instrument_id": "INSTRUMENT-00000007-0000-4000-8000-000000000007",
+      "name": "Synthetic suspended equity",
+      "symbol": "TEST-SUSP",
+      "instrument_type": "EQUITY",
+      "status": "SUSPENDED"
+    },
+    {
+      "instrument_id": "INSTRUMENT-00000008-0000-4000-8000-000000000008",
+      "name": "Synthetic delisted equity",
+      "symbol": "TEST-OLD",
+      "instrument_type": "EQUITY",
+      "status": "DELISTED"
+    }
+  ]
+}

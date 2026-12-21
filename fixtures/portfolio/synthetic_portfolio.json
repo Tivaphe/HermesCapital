@@ -1,0 +1,29 @@
+{
+  "type": "synthetic_domain_fixture",
+  "fund": {
+    "fund_id": "FUND-00000001-0000-4000-8000-000000000001",
+    "experiment_id": "EXPERIMENT-00000001-0000-4000-8000-000000000001",
+    "name": "Hermes Capital synthetic test fund",
+    "mode": "PAPER",
+    "base_currency": "EUR",
+    "initial_capital": "10000.00"
+  },
+  "cash_balances": [
+    {"currency": "EUR", "balance": "8000.00", "reserved": "0.00"},
+    {"currency": "USD", "balance": "1250.00", "reserved": "0.00"}
+  ],
+  "positions": [
+    {
+      "position_id": "POSITION-00000001-0000-4000-8000-000000000001",
+      "instrument_id": "INSTRUMENT-00000001-0000-4000-8000-000000000001",
+      "quantity": "3.5",
+      "reserved_quantity": "0"
+    },
+    {
+      "position_id": "POSITION-00000002-0000-4000-8000-000000000002",
+      "instrument_id": "INSTRUMENT-00000005-0000-4000-8000-000000000005",
+      "quantity": "0.00012500",
+      "reserved_quantity": "0"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+[project]
+name = "hermes-capital"
+version = "0.8.0.dev0"
+description = "Local autonomous paper investment laboratory"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "alembic>=1.14,<2",
+    "pydantic>=2.10,<3",
+    "pydantic-settings>=2.7,<3",
+    "PyYAML>=6.0",
+    "rich>=13.9,<15",
+    "SQLAlchemy>=2.0,<3",
+    "exchange-calendars>=4.13,<5",
+    "typer>=0.15,<1",
+    "tzdata>=2024.1",
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.34,<1",
+    "httpx>=0.28,<1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.9",
+    "mypy>=1.14",
+    "types-PyYAML>=6.0.12",
+    "jsonschema>=4.23,<5",
+]
+
+[project.scripts]
+capital = "hermes_capital.cli.main:app"
+capital-core = "hermes_capital.api.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["backend/src/hermes_capital"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend/src"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+src = ["backend/src", "backend/tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"backend/src/hermes_capital/cli/main.py" = ["B008"]
+"backend/src/hermes_capital/api/routes/*.py" = ["B008"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+files = ["backend/src"]

@@ -1,0 +1,16 @@
+{
+  "mandate_id": "MANDATE-00000001-0000-4000-8000-000000000001",
+  "version": 1,
+  "effective_from": "2026-01-02T15:00:00Z",
+  "owner_authority": "owner",
+  "objective": "Study autonomous management of a fictitious portfolio",
+  "philosophy": "OPPORTUNISTIC_LONG_TERM",
+  "restrictions": {
+    "paper_only": true,
+    "margin": false,
+    "direct_short_selling": false,
+    "direct_leverage": false,
+    "futures": false,
+    "options": false
+  }
+}

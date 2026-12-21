@@ -1,0 +1,18 @@
+schema_version: 1
+
+application:
+  name: "Hermes Capital"
+  environment: "development"
+  runtime_dir: "runtime"
+
+  core_host: "127.0.0.1"
+  core_port: 8766
+  observer_host: "127.0.0.1"
+  observer_port: 8765
+
+  strata_url: "http://127.0.0.1:8080/v1"
+  enable_network_providers: false
+  enable_agent: false
+
+  logging_level: "INFO"
+  database_name: "capital.sqlite3"

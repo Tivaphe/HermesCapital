@@ -1,0 +1,11 @@
+{
+  "instrument_id": "INSTRUMENT-00000003-0000-4000-8000-000000000003",
+  "name": "Synthetic international ETF",
+  "instrument_type": "ETF",
+  "identifiers": {
+    "isin": null,
+    "provider_symbols": {"synthetic": "TEST-ETF"}
+  },
+  "exposure_classes": ["MULTI_ASSET"],
+  "status": "ACTIVE"
+}

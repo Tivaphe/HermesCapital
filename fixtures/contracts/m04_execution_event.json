@@ -1,0 +1,19 @@
+{
+  "contract_version": "m04.execution-event.v1",
+  "mode": "PAPER",
+  "order_id": "ORDER-M04-DEMO",
+  "execution_id": "EXECUTION-M04-DEMO",
+  "status": "FILLED",
+  "filled_quantity": "5",
+  "executed_unit_price": "250.00",
+  "reference_price": "250.00",
+  "gross_consideration": "1250.00",
+  "commission": "1.250000",
+  "currency": "EUR",
+  "bid": "249.95",
+  "ask": "250.00",
+  "spread": "0.05",
+  "slippage_ratio": "0",
+  "observation_id": "OBSERVATION-M04-DEMO",
+  "accounting_transaction_id": "JOURNAL_TRANSACTION-M04-DEMO"
+}

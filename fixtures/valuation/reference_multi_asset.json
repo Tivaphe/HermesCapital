@@ -1,0 +1,36 @@
+{
+  "fixture_version": "m05.reference-multi-asset.v1",
+  "synthetic": true,
+  "valuation_as_of": "2026-01-02T16:00:00Z",
+  "knowledge_cutoff": "2026-01-02T16:00:00Z",
+  "base_currency": "EUR",
+  "initial_capital": "10000",
+  "cash_settled": "2175",
+  "positions": [
+    {
+      "instrument_id": "INSTRUMENT-EQUITY",
+      "instrument_class": "EQUITY",
+      "quantity": "10",
+      "cost": "5000",
+      "price": "550",
+      "currency": "EUR"
+    },
+    {
+      "instrument_id": "INSTRUMENT-ETF",
+      "instrument_class": "ETF",
+      "quantity": "10",
+      "cost": "2800",
+      "price": "283",
+      "currency": "EUR"
+    }
+  ],
+  "expenses": "25",
+  "expected": {
+    "market_value": "8330",
+    "nav": "10505",
+    "carrying_value": "7800",
+    "unrealized_gross": "530",
+    "economic_result": "505",
+    "simple_return": "0.0505"
+  }
+}

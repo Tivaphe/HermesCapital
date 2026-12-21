@@ -1,0 +1,21 @@
+{
+  "contract_version": "m04.order-submission.v1",
+  "mode": "PAPER",
+  "intent_id": "INTENT-M04-DEMO",
+  "fund_id": "FUND-M04-DEMO",
+  "account_id": "ACCOUNT-M04-DEMO",
+  "instrument_id": "INSTRUMENT-M04-DEMO",
+  "listing_id": "LISTING-M04-DEMO",
+  "side": "BUY",
+  "order_type": "MARKET",
+  "quantity": "5",
+  "settlement_currency": "EUR",
+  "time_in_force": "DAY",
+  "limit_price": null,
+  "reservation_price": "250.00",
+  "expires_at": "2026-01-02T17:00:00Z",
+  "session_id": "SESSION-M04-DEMO",
+  "decision_id": "synthetic-cli-demo",
+  "mandate_version_id": "synthetic-mandate-v1",
+  "idempotency_key": "m04-demo-submit"
+}

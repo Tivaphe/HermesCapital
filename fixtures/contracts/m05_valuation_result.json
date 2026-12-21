@@ -1,0 +1,44 @@
+{
+  "contract_version": "m05.valuation-result.v1",
+  "query": {
+    "request_id": "REQ-M05-FIXTURE-001",
+    "experiment_id": "EXPERIMENT-M05-SYNTHETIC",
+    "fund_id": "FUND-M05-SYNTHETIC",
+    "valuation_as_of": "2026-01-02T16:00:00Z",
+    "knowledge_cutoff": "2026-01-02T16:00:00Z",
+    "generated_at": "2026-01-02T16:00:00Z",
+    "accounting_revision_kind": "EXPLICIT",
+    "accounting_revision": 7,
+    "base_currency": "EUR"
+  },
+  "policy": {
+    "policy_id": "valuation-default",
+    "version": 1,
+    "algorithm_version": "m05-deterministic-1"
+  },
+  "snapshot": {
+    "snapshot_id": "SNAPSHOT-REQ-M05-FIXTURE-001",
+    "accounting": {
+      "accounting_revision": 7
+    }
+  },
+  "status": "PARTIAL",
+  "completeness": "PARTIAL",
+  "nav": null,
+  "gross_assets": null,
+  "cash_settled": {"amount": "2175", "currency": "EUR"},
+  "cash_reserved": {"amount": "0", "currency": "EUR"},
+  "cash_available": {"amount": "2175", "currency": "EUR"},
+  "market_value": null,
+  "receivables": null,
+  "simple_return": null,
+  "issues": [
+    {
+      "code": "PRICE_MISSING",
+      "category": "EQUITY",
+      "message": "Synthetic fixture deliberately omits one price.",
+      "reference": "LISTING-M05-MISSING",
+      "affects_nav": true
+    }
+  ]
+}

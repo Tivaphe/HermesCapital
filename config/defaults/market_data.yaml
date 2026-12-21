@@ -1,0 +1,40 @@
+schema_version: 1
+
+market_data:
+  network_enabled: false
+  network_environment_lock: HC_ENABLE_NETWORK_PROVIDERS
+  database_name: market.sqlite3
+  cache_mode: CACHE_ONLY
+  default_mode: OFFLINE
+  request_timeout_seconds: 10
+  max_retries: 2
+  max_response_bytes: 1048576
+  max_redirects: 2
+  max_concurrency: 2
+  min_request_interval_seconds: 0.05
+  deduplication_seconds: 1
+  circuit_failure_threshold: 3
+  circuit_recovery_seconds: 30
+  retry_after_respected: true
+  cache_ttl_seconds: 300
+  providers:
+    preferred:
+      - synthetic.m06
+      - yahoo.finance
+      - kraken.public
+      - ecb.reference.fx
+      - frankfurter.reference.fx
+  freshness_seconds:
+    equity: 86400
+    etf: 86400
+    crypto: 3600
+    fx: 86400
+  execution_requires:
+    - valuation_eligible
+    - execution_eligible
+    - session_open
+    - timestamp_available
+  live_probes:
+    enabled_by_default: false
+    public_only: true
+    credentials: false

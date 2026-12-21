@@ -1,0 +1,10 @@
+{
+  "position_id": "POSITION-00000001-0000-4000-8000-000000000001",
+  "fund_id": "FUND-00000001-0000-4000-8000-000000000001",
+  "account_id": "ACCOUNT-00000001-0000-4000-8000-000000000001",
+  "instrument_id": "INSTRUMENT-00000001-0000-4000-8000-000000000001",
+  "listing_id": null,
+  "quantity": {"value": "3.5"},
+  "reserved_quantity": {"value": "0"},
+  "snapshot_at": "2026-01-02T16:00:00Z"
+}

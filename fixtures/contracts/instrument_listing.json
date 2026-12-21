@@ -1,0 +1,12 @@
+{
+  "listing_id": "LISTING-00000001-0000-4000-8000-000000000001",
+  "instrument_id": "INSTRUMENT-00000003-0000-4000-8000-000000000003",
+  "venue_id": "VENUE-00000001-0000-4000-8000-000000000001",
+  "local_symbol": "TEST-ETF",
+  "quote_unit": {
+    "code": "EUR",
+    "currency": "EUR",
+    "multiplier_to_currency": "1"
+  },
+  "fractional_allowed": true
+}

@@ -1,0 +1,25 @@
+{
+  "contract_version": "m04.market-observation.v1",
+  "observation_id": "OBSERVATION-M04-DEMO",
+  "instrument_id": "INSTRUMENT-M04-DEMO",
+  "listing_id": "LISTING-M04-DEMO",
+  "source": "synthetic.cli.m04.demo",
+  "market_event_at": "2026-01-02T15:00:01Z",
+  "available_at": "2026-01-02T15:00:01Z",
+  "recorded_at": "2026-01-02T15:00:30Z",
+  "quote_currency": "EUR",
+  "market_state": "OPEN",
+  "bid": "249.95",
+  "ask": "250.00",
+  "last": null,
+  "liquidity": null,
+  "data_quality": "FRESH",
+  "execution_mode": "SYNTHETIC_QUOTE",
+  "synthetic": true,
+  "session": {
+    "session_id": "SESSION-M04-DEMO",
+    "opens_at": "2026-01-02T14:00:00Z",
+    "closes_at": "2026-01-02T17:00:00Z",
+    "timezone": "UTC"
+  }
+}

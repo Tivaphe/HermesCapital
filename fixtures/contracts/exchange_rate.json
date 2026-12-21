@@ -1,0 +1,9 @@
+{
+  "base_currency": "EUR",
+  "quote_currency": "USD",
+  "rate": "1.100000",
+  "market_event_at": "2026-01-02T16:00:00Z",
+  "market_data_available_at": "2026-01-02T16:00:00Z",
+  "source": "synthetic.fixture",
+  "nature": "REFERENCE"
+}

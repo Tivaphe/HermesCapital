@@ -1,0 +1,89 @@
+{
+  "fixture_set": "M07_SYNTHETIC_OFFLINE",
+  "as_of": "2026-12-20T00:00:00Z",
+  "actions": [
+    {
+      "action_id": "FIXTURE-M07-DIV-EUR",
+      "revision": 1,
+      "instrument_id": "INSTRUMENT-M07-EQUITY",
+      "listing_id": "LISTING-M07-XPAR",
+      "instrument_class": "EQUITY",
+      "action_type": "DIVIDEND",
+      "status": "ANNOUNCED",
+      "support_level": "AUTOMATIC_VERIFIED",
+      "income_kind": "ORDINARY",
+      "announcement_at": "2026-01-02T12:00:00Z",
+      "ex_date": "2026-01-05T00:00:00Z",
+      "record_date": "2026-01-05T00:00:00Z",
+      "payment_date": "2026-01-08T00:00:00Z",
+      "effective_at": "2026-01-05T00:00:00Z",
+      "known_at": "2026-01-02T12:00:00Z",
+      "system_available_at": "2026-01-02T12:00:01Z",
+      "recorded_at": "2026-01-02T12:00:02Z",
+      "gross_amount_per_unit": {"amount": "2.00", "currency": "EUR"},
+      "withholding_mode": "RATE",
+      "withholding_rate": "0.10",
+      "provenance": {
+        "source": "synthetic.m07",
+        "source_reference": "fixture-m07-div-eur-r1",
+        "observed_at": "2026-01-02T12:00:00Z",
+        "published_at": "2026-01-02T12:00:00Z",
+        "provider_revision": "fixture-r1"
+      }
+    },
+    {
+      "action_id": "FIXTURE-M07-ETF-USD",
+      "revision": 1,
+      "instrument_id": "INSTRUMENT-M07-ETF",
+      "listing_id": "LISTING-M07-XNYS",
+      "instrument_class": "ETF",
+      "action_type": "DISTRIBUTION",
+      "status": "ANNOUNCED",
+      "support_level": "CONTROLLED",
+      "income_kind": "ETF_DISTRIBUTION",
+      "announcement_at": "2026-01-02T12:00:00Z",
+      "ex_date": "2026-01-05T00:00:00Z",
+      "record_date": "2026-01-05T00:00:00Z",
+      "payment_date": "2026-01-08T00:00:00Z",
+      "effective_at": "2026-01-05T00:00:00Z",
+      "known_at": "2026-01-02T12:00:00Z",
+      "system_available_at": "2026-01-02T12:00:01Z",
+      "recorded_at": "2026-01-02T12:00:02Z",
+      "gross_amount_per_unit": {"amount": "1.25", "currency": "USD"},
+      "withholding_mode": "PER_UNIT_AMOUNT",
+      "withholding_amount_per_unit": {"amount": "0.25", "currency": "USD"},
+      "provenance": {
+        "source": "synthetic.m07",
+        "source_reference": "fixture-m07-etf-usd-r1",
+        "observed_at": "2026-01-02T12:00:00Z",
+        "published_at": "2026-01-02T12:00:00Z",
+        "provider_revision": "fixture-r1"
+      }
+    },
+    {
+      "action_id": "FIXTURE-M07-SPLIT-2-1",
+      "revision": 1,
+      "instrument_id": "INSTRUMENT-M07-EQUITY",
+      "listing_id": "LISTING-M07-XPAR",
+      "instrument_class": "EQUITY",
+      "action_type": "SPLIT",
+      "status": "ANNOUNCED",
+      "support_level": "AUTOMATIC_VERIFIED",
+      "announcement_at": "2026-01-02T12:00:00Z",
+      "effective_at": "2026-01-05T00:00:00Z",
+      "known_at": "2026-01-02T12:00:00Z",
+      "system_available_at": "2026-01-02T12:00:01Z",
+      "recorded_at": "2026-01-02T12:00:02Z",
+      "ratio_numerator": "2",
+      "ratio_denominator": "1",
+      "fraction_policy": "NOT_APPLICABLE",
+      "provenance": {
+        "source": "synthetic.m07",
+        "source_reference": "fixture-m07-split-r1",
+        "observed_at": "2026-01-02T12:00:00Z",
+        "published_at": "2026-01-02T12:00:00Z",
+        "provider_revision": "fixture-r1"
+      }
+    }
+  ]
+}

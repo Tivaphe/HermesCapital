@@ -1,3 +1,5 @@
+![Hermes Capital — Globe financier IA](Hermes%20Capital%20_%20Globe%20financier%20IA.png)
+
 # ◈ Hermes Capital
 
 **Laboratoire local d'expérimentation d'investissement fictif**

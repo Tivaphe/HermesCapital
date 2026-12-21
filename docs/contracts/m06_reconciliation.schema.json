@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermes-capital.local/contracts/m06_reconciliation.schema.json",
+  "title": "M06 Reconciliation",
+  "type": "object",
+  "required": ["status", "database", "counts", "issues"],
+  "properties": {
+    "status": {"type": "string", "enum": ["PASS", "FAIL"]},
+    "database": {"type": "object"},
+    "counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+    "issues": {"type": "array", "items": {"type": "object"}}
+  },
+  "additionalProperties": false
+}

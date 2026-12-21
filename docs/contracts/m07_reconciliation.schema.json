@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermes-capital.local/contracts/m07_reconciliation.schema.json",
+  "title": "M07 reconciliation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "fund_id", "counts", "checks"],
+  "properties": {
+    "status": {"type": "string", "enum": ["PASS", "FAIL"]},
+    "fund_id": {"type": "string", "minLength": 1},
+    "counts": {
+      "type": "object",
+      "additionalProperties": {"type": "integer", "minimum": 0}
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["check_id", "status", "description"],
+        "properties": {
+          "check_id": {"type": "string"},
+          "status": {"type": "string", "enum": ["PASS", "FAIL"]},
+          "description": {"type": "string"}
+        }
+      }
+    }
+  }
+}

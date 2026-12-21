@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermes-capital.local/contracts/m07_corporate_action.schema.json",
+  "title": "M07 corporate action revision",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "action_id",
+    "revision",
+    "instrument_id",
+    "instrument_class",
+    "action_type",
+    "status",
+    "support_level",
+    "announcement_at",
+    "known_at",
+    "system_available_at",
+    "recorded_at",
+    "provenance"
+  ],
+  "properties": {
+    "action_id": {"type": "string", "minLength": 1},
+    "revision": {"type": "integer", "minimum": 1},
+    "instrument_id": {"type": "string", "minLength": 1},
+    "listing_id": {"type": ["string", "null"]},
+    "instrument_class": {"type": "string", "minLength": 1},
+    "action_type": {"type": "string"},
+    "status": {"type": "string"},
+    "support_level": {"type": "string"},
+    "announcement_at": {"type": "string", "format": "date-time"},
+    "ex_date": {"type": ["string", "null"], "format": "date-time"},
+    "record_date": {"type": ["string", "null"], "format": "date-time"},
+    "payment_date": {"type": ["string", "null"], "format": "date-time"},
+    "effective_at": {"type": ["string", "null"], "format": "date-time"},
+    "known_at": {"type": "string", "format": "date-time"},
+    "system_available_at": {"type": "string", "format": "date-time"},
+    "processed_at": {"type": ["string", "null"], "format": "date-time"},
+    "recorded_at": {"type": "string", "format": "date-time"},
+    "income_kind": {"type": ["string", "null"]},
+    "gross_amount_per_unit": {"$ref": "#/$defs/money"},
+    "withholding_mode": {"type": "string"},
+    "withholding_amount_per_unit": {"$ref": "#/$defs/money"},
+    "withholding_rate": {"type": ["string", "null"]},
+    "fraction_policy": {"type": "string"},
+    "cash_in_lieu_price": {"$ref": "#/$defs/money"},
+    "ratio_numerator": {"type": ["string", "null"]},
+    "ratio_denominator": {"type": ["string", "null"]},
+    "new_instrument_id": {"type": ["string", "null"]},
+    "new_listing_id": {"type": ["string", "null"]},
+    "provenance": {"$ref": "#/$defs/provenance"}
+  },
+  "$defs": {
+    "money": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["amount", "currency"],
+      "properties": {
+        "amount": {"type": "string"},
+        "currency": {"type": "string", "pattern": "^[A-Z]{3}$"}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "source_reference", "observed_at"],
+      "properties": {
+        "source": {"type": "string", "minLength": 1},
+        "source_reference": {"type": "string", "minLength": 1},
+        "observed_at": {"type": "string", "format": "date-time"},
+        "published_at": {"type": ["string", "null"], "format": "date-time"},
+        "provider_revision": {"type": ["string", "null"]},
+        "payload_hash": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

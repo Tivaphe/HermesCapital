@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermes-capital.local/contracts/m06_provider.schema.json",
+  "title": "M06 Provider Capability",
+  "type": "object",
+  "required": ["provider_id", "display_name", "mode", "capability_status", "implementation_status", "live_status", "asset_classes", "supported_granularities"],
+  "properties": {
+    "provider_id": {"type": "string", "minLength": 1},
+    "display_name": {"type": "string", "minLength": 1},
+    "mode": {"type": "string"},
+    "capability_status": {"type": "string", "enum": ["IMPLEMENTED_OFFLINE_VERIFIED", "LIVE_VERIFIED", "LIVE_NOT_VERIFIED"]},
+    "endpoint": {"type": ["string", "null"], "format": "uri"},
+    "asset_classes": {"type": "array", "items": {"type": "string"}},
+    "supported_granularities": {"type": "array", "items": {"type": "string"}},
+    "supports_history": {"type": "boolean"},
+    "supports_quotes": {"type": "boolean"},
+    "supports_fx": {"type": "boolean"},
+    "requires_credentials": {"type": "boolean"},
+    "live_verified": {"type": "boolean"},
+    "terms_verified": {"type": "boolean"},
+    "offline_verified": {"type": "boolean"},
+    "implementation_status": {"type": "string"},
+    "live_status": {"type": "string"}
+  },
+  "additionalProperties": true
+}

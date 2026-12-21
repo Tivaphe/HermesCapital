@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermes-capital.local/contracts/m07_processing_result.schema.json",
+  "title": "M07 processing result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["operation_type", "status", "action_id", "revision", "support_level", "idempotent_replay", "details", "issues"],
+  "properties": {
+    "operation_type": {"type": "string"},
+    "status": {"type": "string", "enum": ["ANNOUNCED", "COMPLETE", "NO_RIGHTS", "REVIEW_REQUIRED", "BLOCKED", "FAILED"]},
+    "action_id": {"type": "string", "minLength": 1},
+    "revision": {"type": "integer", "minimum": 1},
+    "support_level": {"type": "string", "enum": ["AUTOMATIC_VERIFIED", "CONTROLLED", "DETECTION_REVIEW"]},
+    "processing_id": {"type": ["string", "null"]},
+    "entitlement_id": {"type": ["string", "null"]},
+    "payment_id": {"type": ["string", "null"]},
+    "ledger_transaction_id": {"type": ["string", "null"]},
+    "idempotent_replay": {"type": "boolean"},
+    "details": {"type": "object"},
+    "issues": {"type": "array", "items": {"type": "string"}}
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermes-capital.local/contracts/m04/market-observation-v1.json",
+  "title": "Hermes Capital M04 synthetic market observation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract_version",
+    "observation_id",
+    "instrument_id",
+    "listing_id",
+    "source",
+    "market_event_at",
+    "available_at",
+    "recorded_at",
+    "quote_currency",
+    "market_state",
+    "bid",
+    "ask",
+    "data_quality",
+    "synthetic",
+    "session"
+  ],
+  "properties": {
+    "contract_version": {"const": "m04.market-observation.v1"},
+    "observation_id": {"type": "string", "minLength": 1},
+    "instrument_id": {"type": "string", "minLength": 1},
+    "listing_id": {"type": "string", "minLength": 1},
+    "source": {"type": "string", "minLength": 1},
+    "market_event_at": {"type": "string", "format": "date-time"},
+    "available_at": {"type": "string", "format": "date-time"},
+    "recorded_at": {"type": "string", "format": "date-time"},
+    "quote_currency": {"const": "EUR"},
+    "market_state": {
+      "enum": ["PRE_MARKET", "OPEN", "HALTED", "CLOSED", "POST_MARKET", "UNKNOWN", "CONTINUOUS"]
+    },
+    "bid": {"type": ["string", "null"]},
+    "ask": {"type": ["string", "null"]},
+    "last": {"type": ["string", "null"]},
+    "liquidity": {"type": ["string", "null"]},
+    "data_quality": {"enum": ["FRESH", "STALE", "INVALID", "MISSING"]},
+    "execution_mode": {"enum": ["SYNTHETIC_QUOTE", "SYNTHETIC_INTRADAY_BAR", "SYNTHETIC_DAILY_BAR"]},
+    "synthetic": {"const": true},
+    "session": {
+      "type": "object",
+      "required": ["session_id", "opens_at", "closes_at", "timezone"],
+      "properties": {
+        "session_id": {"type": "string", "minLength": 1},
+        "opens_at": {"type": "string", "format": "date-time"},
+        "closes_at": {"type": "string", "format": "date-time"},
+        "timezone": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+    }
+  }
+}

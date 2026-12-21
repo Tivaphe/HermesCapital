@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermes-capital.local/contracts/m06_market_observation.schema.json",
+  "title": "M06 Market Observation",
+  "type": "object",
+  "required": ["kind", "observation_id", "instrument_id", "provider_id", "observation_type", "market_event_at", "system_available_at", "received_at", "ingested_at", "provenance", "quality", "knowledge_mode", "revision"],
+  "properties": {
+    "kind": {"type": "string", "enum": ["MarketObservation", "PriceObservation", "QuoteObservation", "TradeObservation", "OHLCVBar", "FXRateObservation"]},
+    "observation_id": {"type": "string", "minLength": 1},
+    "instrument_id": {"type": "string", "minLength": 1},
+    "listing_id": {"type": ["string", "null"]},
+    "provider_id": {"type": "string", "minLength": 1},
+    "observation_type": {"type": "string"},
+    "market_event_at": {"type": "string", "format": "date-time"},
+    "available_at": {"type": ["string", "null"], "format": "date-time"},
+    "system_available_at": {"type": "string", "format": "date-time"},
+    "received_at": {"type": "string", "format": "date-time"},
+    "ingested_at": {"type": "string", "format": "date-time"},
+    "value": {"type": ["string", "null"]},
+    "currency": {"type": ["string", "null"], "pattern": "^[A-Z]{3}$"},
+    "quote_unit": {"type": ["string", "null"]},
+    "adjustment": {"type": "string"},
+    "knowledge_mode": {"type": "string", "enum": ["AS_KNOWN", "ECONOMIC_RECONSTRUCTION"]},
+    "revision": {"type": "integer", "minimum": 1},
+    "provenance": {"$ref": "#/$defs/provenance"},
+    "quality": {"type": "object"}
+  },
+  "$defs": {
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "provider_published_at": {"type": ["string", "null"], "format": "date-time"},
+        "system_available_at": {"type": "string", "format": "date-time"}
+      }
+    }
+  },
+  "additionalProperties": true
+}

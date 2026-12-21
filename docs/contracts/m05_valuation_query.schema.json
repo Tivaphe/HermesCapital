@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermes-capital.local/contracts/m05/valuation-query-v1.json",
+  "title": "Hermes Capital M05 valuation query",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract_version",
+    "request_id",
+    "experiment_id",
+    "fund_id",
+    "valuation_as_of",
+    "knowledge_cutoff",
+    "generated_at",
+    "base_currency",
+    "accounting_revision_kind",
+    "knowledge_mode"
+  ],
+  "properties": {
+    "contract_version": {"const": "m05.valuation-query.v1"},
+    "request_id": {"type": "string", "minLength": 1},
+    "experiment_id": {"type": "string", "minLength": 1},
+    "fund_id": {"type": "string", "minLength": 1},
+    "valuation_as_of": {"type": "string", "format": "date-time"},
+    "knowledge_cutoff": {"type": "string", "format": "date-time"},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "accounting_revision_kind": {"enum": ["LATEST", "EXPLICIT"]},
+    "accounting_revision": {"type": ["integer", "null"], "minimum": 0},
+    "base_currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
+    "price_policy_id": {"type": "string", "minLength": 1},
+    "price_policy_version": {"type": "integer", "minimum": 1},
+    "fx_policy_id": {"type": "string", "minLength": 1},
+    "fx_policy_version": {"type": "integer", "minimum": 1},
+    "quality_scope": {"type": "string", "minLength": 1},
+    "include_liquidation": {"type": "boolean"},
+    "reporting_timezone": {"type": "string", "minLength": 1},
+    "correlation_id": {"type": "string", "minLength": 1},
+    "knowledge_mode": {"enum": ["AS_KNOWN", "HISTORICAL_RECONSTRUCTION"]}
+  }
+}

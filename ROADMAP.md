@@ -1,6 +1,6 @@
 # Roadmap
 
-Les jalons restent séquentiels et nécessitent une décision explicite. M00, M01 et M02 sont conservés. M03, M04, M05, M06 et M06.1 sont terminés avec réserves. M07.1 est clôturé avec réserves après l'acceptance financière finale de Phase I, limitée aux corporate actions synthétiques/offline. M08 est explicitement autorisé et limité à l'API HTTP locale, authentifiée, versionnée, offline/PAPER et documentée ; les jalons suivants restent interdits.
+Les jalons restent séquentiels et nécessitent une décision explicite. M00, M01 et M02 sont conservés. M03, M04, M05, M06 et M06.1 sont terminés avec réserves. M07.1 est clôturé avec réserves après l'acceptance financière finale de Phase I, limitée aux corporate actions synthétiques/offline. M08 est explicitement autorisé et limité à l'API HTTP locale, authentifiée, versionnée, offline/PAPER et documentée. M09 a depuis reçu une autorisation propriétaire explicite et a commencé, strictement limité au tableau de bord initial en lecture seule ; les jalons suivants restent interdits.
 
 | Jalon | Objet | État / critère de sortie |
 |---|---|---|
@@ -15,7 +15,7 @@ Les jalons restent séquentiels et nécessitent une décision explicite. M00, M0
 | M06.1 | Operational readiness, provider verification and financial integration | `COMPLETE_WITH_RESERVATIONS` — live non vérifié |
 | M07.1 | Corporate actions and investment income | `COMPLETE_WITH_RESERVATIONS` — acceptance Phase I PASS, migration 0005, M03 atomicité, fixtures, contrats, tests offline et CLI; réserves synthétiques/offline documentées |
 | M08 | API HTTP locale | `M08 AUTHORIZED: YES` — implémentée avec réserves ; migration 0006 explicite, bearer local, scopes, OpenAPI, CLI, demo offline et tests HTTP |
-| M09 | Frontend initial | interdit |
+| M09 | Frontend initial | `AUTHORIZED / IN_PROGRESS` — dashboard local, synthétique/PAPER, lecture seule ; voir `docs/milestones/M09-frontend-initial.md` |
 | M10 | Performance complète | interdit |
 | M11 | Fiscalité | interdit |
 | M12+ | Risque, benchmarks, MCP, Hermes, mémoire, apprentissage, etc. | interdit |

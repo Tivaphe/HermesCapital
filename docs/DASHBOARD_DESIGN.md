@@ -61,6 +61,6 @@ Le dashboard doit être professionnel, dense mais lisible, et ne pas ressembler 
 
 Les chiffres calculés par le backend doivent être identifiés par une source et un instant. Le navigateur ne doit pas recalculer seul une performance officielle. Une cotation périmée, une absence de donnée ou un portefeuille de démonstration doivent être explicitement signalés.
 
-## État M00
+## État M09
 
-Aucun frontend n'est implémenté. La palette et l'organisation sont une direction validée à détailler en M09.
+L'autorisation M09 a été donnée le 21 décembre 2026. Le tableau de bord initial React/TypeScript est en cours : les pages P0 sont présentes en lecture seule, avec mode synthétique clairement marqué et raccordement optionnel à l'API M08. Les pages P1–P3 restent hors périmètre. Voir `docs/milestones/M09-frontend-initial.md`.

@@ -15,10 +15,12 @@
 - **M07.1 :** `COMPLETE_WITH_RESERVATIONS` — acceptance financière finale PASS, corporate actions synthétiques/offline
 - **M08 AUTHORIZED :** `YES`
 - **M08 STARTED :** `YES` — API HTTP locale livrée avec réserves documentées
+- **M09 AUTHORIZED :** `YES` — autorisation propriétaire explicite le 21 décembre 2026
+- **M09 STARTED :** `YES` — dashboard initial local, synthétique/PAPER et en lecture seule ; voir `docs/milestones/M09-frontend-initial.md`
 - **Expérience officielle :** `NOT_STARTED`
 - **Trading réel :** `DISABLED`
 
-Aucun compte réel, credential, abonnement, service permanent, publication, commit, push automatique, expérience officielle ou trading réel n'a été créé. La copie Git observée est entièrement non suivie ; aucun reset destructif n'a été effectué.
+Aucun compte réel, credential, abonnement, service permanent, expérience officielle ou trading réel n'a été créé. Le dépôt est versionné par Git ; le dashboard M09 est en développement sur une branche de travail. Aucun runtime financier n'est migré ou provisionné automatiquement.
 
 ## Autorités et frontières
 
@@ -89,6 +91,6 @@ Les résultats de la dernière passe réelle sont :
 | serveur réel | PASS sur `127.0.0.1:8766`; liveness `200`, readiness pré-migration `503` |
 | réseau financier | désactivé pour la demo et les tests |
 
-## Décision terminale
+## Décision actuelle
 
-Cette demande s'arrête après M08, son contrat, sa validation HTTP et ses réserves documentées. Ne pas commencer M09, le frontend, MCP, Hermes Agent, Strata, une expérience officielle, un compte réel ou le trading réel.
+M09 a reçu l'autorisation propriétaire le 21 décembre 2026. Le travail actif est limité au tableau de bord initial en lecture seule, offline-first, utilisant l'API M08 et des valeurs de démonstration explicitement fictives ; voir `docs/milestones/M09-frontend-initial.md`. La clôture M09 reste conditionnée à la validation navigateur et aux contrôles frontend. Ne pas commencer M10+, MCP, Hermes Agent, Strata, une expérience officielle, un compte réel ou le trading réel sans nouvelle autorisation explicite.

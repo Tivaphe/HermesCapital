@@ -17,9 +17,22 @@ Hermes Capital étudie des modèles financiers synthétiques, leur comptabilité
 - **M06 :** `M06_COMPLETE_WITH_RESERVATIONS`
 - **M07.1 :** `COMPLETE_WITH_RESERVATIONS` — final Phase I financial acceptance PASS on synthetic/offline scope, M03 remains authority
 - **M08 :** `AUTHORIZED / IMPLEMENTED_WITH_RESERVATIONS` — API HTTP locale, bearer local, scopes, OpenAPI, CLI et tests HTTP
+- **M09 :** `AUTHORIZED / IN_PROGRESS` — dashboard initial en français, synthétique/PAPER et lecture seule
 - **Mode :** opérations synthétiques, offline-first, `PAPER`, settlement EUR V1
 
 M00, M01, M02, la décision M03 et les rapports M04–M06.1 sont conservés. M04 est terminé avec réserves pour la plateforme et la préservation externe. M05 est clôturé sous `M05_COMPLETE_WITH_RESERVATIONS`; M06 est clôturé sous `M06_COMPLETE_WITH_RESERVATIONS` avec réserves explicites; M07.1 est clôturé sous `COMPLETE_WITH_RESERVATIONS` pour son périmètre synthétique/offline.
+
+## Dashboard M09 en cours
+
+Le dashboard React/TypeScript fournit une vue d'ensemble, portefeuille, transactions, allocation, performance, configuration du fonds et santé des services. Par défaut il affiche un jeu de démonstration explicitement fictif. La connexion à l'API M08 est optionnelle et en lecture seule ; aucun ordre ne peut être envoyé depuis cette première interface.
+
+```bash
+cd frontend
+npm ci
+npm run dev
+```
+
+L'API locale doit être démarrée séparément et le principal provisionné explicitement pour quitter le mode démo. Voir [`docs/milestones/M09-frontend-initial.md`](docs/milestones/M09-frontend-initial.md) et [`frontend/README.md`](frontend/README.md).
 
 ## Ce que M03 fournit
 

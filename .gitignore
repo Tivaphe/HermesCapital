@@ -15,6 +15,7 @@ __pycache__/
 .pytype/
 .coverage
 coverage.xml
+*.tsbuildinfo
 htmlcov/
 
 # Frontend and tool caches
